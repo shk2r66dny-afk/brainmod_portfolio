@@ -8,6 +8,7 @@ Includes a small negation check (e.g. "no dizziness") -- a deliberately
 simple heuristic, itself a documented limitation vs. a real NLP/LLM approach
 (it will miss double negation, distant negation, and sarcasm).
 """
+
 from __future__ import annotations
 
 import re
@@ -25,7 +26,12 @@ def extract_structured(note: str) -> dict:
         idx = note_l.find(kw)
         if idx == -1:
             continue
-        window = note_l[max(0, idx - 12):idx]
+        clause_start = (
+            max(note_l.rfind(sep, 0, idx) + 1 for sep in (";", "."))
+            if any(sep in note_l[:idx] for sep in (";", "."))
+            else 0
+        )
+        window = note_l[clause_start:idx]
         if not any(neg in window for neg in NEGATION_TERMS):
             flags.append(kw)
     return {
