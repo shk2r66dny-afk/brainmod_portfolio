@@ -1,8 +1,8 @@
 # EEG/QEEG Model-Readiness & Domain-Shift Dashboard
 
-Interactive Streamlit portfolio piece built for the **Brainmod Limited — ML/AI
-Pipelines Intern (EEG, QEEG & Clinical Data Systems)** application, by
-**KONG Fung, Willson** (BSc Physics, The Chinese University of Hong Kong).
+Interactive Streamlit portfolio piece built for the Brainmod Limited — ML/AI
+Pipelines Intern (EEG, QEEG & Clinical Data Systems) application, by
+KONG Fung, Willson from CUHK.
 
 **Live demo:** `<PASTE YOUR STREAMLIT COMMUNITY CLOUD URL HERE AFTER DEPLOY>`
 
@@ -37,9 +37,6 @@ pipeline re-run in real time.
   noisy order-parameter data via 3D FFTs — the same spectral-decomposition
   logic as this dashboard's QEEG band-power tab. Full validation and
   limitations write-up: [`PROJECT_NOTE.md`](PROJECT_NOTE.md).
-- **Clinical Bridge HK** — a pandas ETL pipeline achieving 100% schema
-  conformity across Hong Kong's 18 districts, with authored SOPs and data
-  dictionaries and a Dash/Plotly multi-page dashboard.
 - Additional coursework notebooks (PHYS1712 experimental error-propagation
   labs, PHYS3061 numerical-methods portfolio) available on request.
 
@@ -78,4 +75,4 @@ brainmod_portfolio/
 
 ## Contact
 
-KONG Fung, Willson · 1155247901@link.cuhk.edu.hk · linkedin.com/in/willsonkong
+KONG Fung, Willson · 1155247901@link.cuhk.edu.hk 
